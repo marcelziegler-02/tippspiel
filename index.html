@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Playoff-Tippspiel 2027</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Unser Tippspiel zu den Playoffs">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Tippspiel"><meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="theme-color" content="#050b1d">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"><link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<style>html,body{margin:0;height:100%;background:#050b1d;color:#fff;font:17px/1.4 system-ui,sans-serif;overflow:hidden}iframe{position:fixed;inset:0;width:100%;height:100%;border:0;background:transparent}#w{position:fixed;inset:0;display:grid;place-content:center;justify-items:center;gap:16px;text-align:center;padding:20px}#w img{width:120px;border-radius:26px}a{color:#ffd60a}</style>
+</head><body>
+<div id="w"><img src="icon-192.png" alt=""><p>Stadion wird geöffnet …</p><p><a href="https://script.google.com/macros/s/AKfycbxJTdL49GPN0EE6BH-Ty0ien-h_XvFfQokDkp8LLLiUu3Ej-0ujs5rhW6cPfv5WVybV/exec">Lädt nicht? Direkt öffnen</a></p></div>
+<iframe id="f" title="Playoff-Tippspiel 2027" allow="clipboard-write; web-share" src="https://script.google.com/macros/s/AKfycbxJTdL49GPN0EE6BH-Ty0ien-h_XvFfQokDkp8LLLiUu3Ej-0ujs5rhW6cPfv5WVybV/exec"></iframe>
+<script>
+/* Merkt Name und Entwurf auf diesem Gerät, weil Browser eingebetteten Seiten den Speicher oft leeren */
+const ok=o=>/^https:\/\/[a-z0-9-]+-script\.googleusercontent\.com$/.test(o);
+addEventListener('message',e=>{const d=e.data;if(!ok(e.origin)||!d||typeof d.tipp2027!=='string')return;
+  try{if(d.tipp2027==='hol'){const o={};for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k.startsWith('tipp2027'))o[k]=localStorage.getItem(k)}e.source.postMessage({tipp2027:'da',o},e.origin)}
+  else if(d.tipp2027==='merk'&&typeof d.k==='string'&&d.k.startsWith('tipp2027')&&typeof d.v==='string'&&d.v.length<20000)localStorage.setItem(d.k,d.v)}catch{}});
+</script></body></html>
